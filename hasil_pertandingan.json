@@ -1,0 +1,30 @@
+[
+    {
+        "game_id": "gam7712ad7cd1",
+        "url": "https://www.nfhsnetwork.com/events/seabury-hall-high-school-makawao-hi/gam7712ad7cd1",
+        "title": "Seabury Hall High School vs Kamehameha School - Maui Boys Varsity Basketball",
+        "description": "Watch Seabury Hall High School vs Kamehameha School - Maui Boys Varsity Basketball live and on demand on NFHS Network.",
+        "image": "https://social.nfhsnetwork.com/gam7712ad7cd1_1795374019422.png",
+        "teams": "Seabury Hall High School vs Kamehameha School - Maui",
+        "sport": "Basketball",
+        "start_date": "2026-11-26T04:00:00.000Z",
+        "end_date": "2026-11-26T04:00:01.500Z",
+        "location": "",
+        "status": 200,
+        "game_resource_path": ""
+    },
+    {
+        "game_id": "gam08eac1235b",
+        "url": "https://www.nfhsnetwork.com/events/downey-high-school-downey-ca/gam08eac1235b",
+        "title": "Downey High School vs Tesoro High School Girls Varsity Basketball",
+        "description": "Watch Downey High School vs Tesoro High School Girls Varsity Basketball live and on demand on NFHS Network.",
+        "image": "https://social.nfhsnetwork.com/gam08eac1235b_1794592401822.png",
+        "teams": "Downey High School vs Tesoro High School",
+        "sport": "Basketball",
+        "start_date": "2026-11-26T03:30:00.000Z",
+        "end_date": "2026-11-26T03:30:02.000Z",
+        "location": "",
+        "status": 200,
+        "game_resource_path": ""
+    }
+]
